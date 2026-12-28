@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Synthesis"
+  short_description: "Compare related findings within each review section"
+  default_prompt: "Use $linguistics-review:review-synthesize to compare findings within each category, explain what follows jointly and why, and give the sentences the writer needs to retain in the argument."

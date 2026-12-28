@@ -1,0 +1,4 @@
+interface:
+  display_name: "Narrative Literature Review"
+  short_description: "Develop an interpretation across connected comparisons"
+  default_prompt: "Use $linguistics-review:write-narrative-review to write a scholarly review that defends one thesis. Compare studies within each category, explain the inference each comparison warrants and show why the claims support that thesis."

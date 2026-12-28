@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Annotations"
+  short_description: "Build a concise annotated bibliography from supplied works"
+  default_prompt: "Use $linguistics-review:review-annotate to create lean annotations for the supplied literature, with a passage locator and a proposed use for each work."

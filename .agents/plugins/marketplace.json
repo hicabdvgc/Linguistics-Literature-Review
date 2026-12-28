@@ -1,0 +1,20 @@
+{
+  "name": "linguistics-review-local",
+  "interface": {
+    "displayName": "Linguistics Review Workflow"
+  },
+  "plugins": [
+    {
+      "name": "linguistics-review",
+      "source": {
+        "source": "local",
+        "path": "./linguistics-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

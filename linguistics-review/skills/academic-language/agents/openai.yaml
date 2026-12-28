@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Language"
+  short_description: "Revise for formal, connected academic prose"
+  default_prompt: "Use $linguistics-review:academic-language to revise my academic prose. Preserve the reasoning within each comparison and across claims. Remove defensive writing, conversational framing and decoration. Use author and year alone for ordinary APA citations."

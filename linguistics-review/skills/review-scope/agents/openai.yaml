@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Scope"
+  short_description: "Set a review’s purpose, questions and boundaries"
+  default_prompt: "Use $linguistics-review:review-scope to define a workable scope for my literature review, test the eligibility rules on borderline cases and give me a brief for the next stage."

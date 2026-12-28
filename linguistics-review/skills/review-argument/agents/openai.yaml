@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Argument"
+  short_description: "Develop and revise a thesis from annotated scholarship"
+  default_prompt: "Use $linguistics-review:review-argument to develop or retest one thesis. State each supporting claim, its grounds, and how the claims together warrant the answer."

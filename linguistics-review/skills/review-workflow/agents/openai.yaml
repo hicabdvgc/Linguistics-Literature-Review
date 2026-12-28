@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run a Linguistics Review"
+  short_description: "Coordinate the review, specialist drafts and checks"
+  default_prompt: "Use $linguistics-review:review-workflow to write my review in formal prose. Relate findings within categories and show how the claims support one answer. Use distinct content and language subagents where available and reject defensive writing throughout."

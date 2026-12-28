@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empirical Literature Review Section"
+  short_description: "Establish the rationale for an empirical study"
+  default_prompt: "Use $linguistics-review:write-review-section to develop the scholarly rationale for my study. Keep citations beside each premise and explain which comparison motivates the design."

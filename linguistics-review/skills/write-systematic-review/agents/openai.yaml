@@ -1,0 +1,4 @@
+interface:
+  display_name: "Systematic Review Writing"
+  short_description: "Report selection, appraisal and synthesis by question"
+  default_prompt: "Use $linguistics-review:write-systematic-review to write a formal review from my protocol and evidence. Explain each comparison with its sources and include the study tables and reporting checklist."

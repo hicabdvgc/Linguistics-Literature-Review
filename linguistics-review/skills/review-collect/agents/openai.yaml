@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Collection"
+  short_description: "Retrieve, verify and track reports and supplements"
+  default_prompt: "Use $linguistics-review:review-collect to collect the candidate reports, check each file against its citation and help me access any outstanding items."

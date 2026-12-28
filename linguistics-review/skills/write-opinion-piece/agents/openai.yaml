@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scholarly Opinion Piece"
+  short_description: "Defend a scholarly position against its strongest rival"
+  default_prompt: "Use $linguistics-review:write-opinion-piece to defend a position in formal academic prose. Credit the evidence for each interpretation and explain what the choice between them changes."

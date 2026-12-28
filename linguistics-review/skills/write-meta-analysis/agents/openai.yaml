@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write a meta-analysis"
+  short_description: "Explain checked quantitative results in their context"
+  default_prompt: "Use $linguistics-review:write-meta-analysis to interpret my verified estimates in formal academic language. Relate them to the task and its measures, cite sources at first use and include the methods appendix and reporting checklist."

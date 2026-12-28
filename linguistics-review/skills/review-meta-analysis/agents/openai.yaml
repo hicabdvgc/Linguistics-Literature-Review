@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze meta-analytic evidence"
+  short_description: "Calculate and check effects, models and sensitivity analyses"
+  default_prompt: "Use $linguistics-review:review-meta-analysis to check my extracted data, analyze comparable effects by question and return reproducible estimates, plots and exclusions."

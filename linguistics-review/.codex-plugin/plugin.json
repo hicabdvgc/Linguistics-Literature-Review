@@ -1,0 +1,21 @@
+{
+  "name": "linguistics-review",
+  "version": "1.4.0",
+  "description": "Plan, conduct, write and check linguistics reviews. Turn completed analysis into a focused argument or revise the prose independently.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Linguistics Review Workflow",
+    "shortDescription": "Research, write and check reviews in linguistics",
+    "longDescription": "Prepare a literature section, narrative review, opinion piece, systematic review or meta-analysis. Compare findings within each category and develop one answer from the claims they support. Writing and checking passes require formal academic prose and reject defensive writing throughout. Ordinary APA 7 citations use author and year alone.",
+    "category": "Education & Research",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $linguistics-review:review-workflow to develop one answer through synthesis within each category. Use the specialist subagents where available. Check argument and citations, reject defensive writing, and identify the work performed.",
+      "Use $linguistics-review:academic-content and $linguistics-review:academic-language to turn my completed analysis into a connected section for readers outside my specialty. Exclude defensive writing. Return only the section.",
+      "Use $linguistics-review:check-review-content and $linguistics-review:check-review-references to check this review against the evidence and journal rules. Report findings separately and leave the draft unchanged."
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Content"
+  short_description: "Build a connected argument from completed analysis"
+  default_prompt: "Use $linguistics-review:academic-content to organize my completed analysis around one answer. Develop distinct claims, give the reasons why each follows, and cite premises and borrowings at first use. Exclude defensive writing throughout."

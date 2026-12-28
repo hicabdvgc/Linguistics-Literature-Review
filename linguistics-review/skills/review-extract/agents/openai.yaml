@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Evidence Extraction"
+  short_description: "Summarize full works and extract traceable evidence"
+  default_prompt: "Use $linguistics-review:review-extract to read the supplied works in full, summarize each and extract the evidence needed for my review questions, including locators and appraisal."

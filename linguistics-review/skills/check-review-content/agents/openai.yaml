@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Review Content"
+  short_description: "Check evidence, argument and formal academic prose"
+  default_prompt: "Use $linguistics-review:check-review-content to recover the thesis and its supporting claims from the draft. Check synthesis within each category, reasoning across categories, evidence, register and coherence. Reject defensive writing. Leave the text unchanged."

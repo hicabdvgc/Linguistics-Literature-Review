@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Search and Selection"
+  short_description: "Search databases and screen records and full reports"
+  default_prompt: "Use $linguistics-review:review-search-select to search the relevant sources for my review, screen the results against my criteria and keep a record I can resume after collection."

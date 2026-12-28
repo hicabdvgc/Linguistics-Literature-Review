@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Format and References"
+  short_description: "Check first-use citations, entries and manuscript format"
+  default_prompt: "Use $linguistics-review:check-review-references to check citation placement, identity and layout. For ordinary APA citations check for author and year alone. Preserve required locators. Leave the manuscript unchanged."
