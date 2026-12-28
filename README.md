@@ -1,5 +1,4 @@
-# Linguistics-Literature-Review
-A pipeline for writing LR in linguistics.
+# Linguistics Review Workflow
 
 **Codex plugin · Version 1.4.0 · 18 skills**
 
@@ -12,10 +11,6 @@ Linguistics Review helps researchers turn a question about language into a liter
 The plugin helps you build an argument from comparisons across studies. For example, most speakers in a classroom might switch languages at least once even if very few utterances contain a switch. A review of how common code-switching is must therefore distinguish studies that count speakers from those that count utterances. The workflow groups findings by the question they answer, compares the evidence within each group and explains how the results fit together.
 
 ## Installation
-
-**From this repository.** Choose **Code → Download ZIP** on GitHub and extract the archive, or clone the repository. Open the folder containing `.agents/` and `linguistics-review/`. The complete package is already unpacked here. Continue with step 2 below.
-
-[Plugin ZIP](linguistics-review.zip) · [Workflow guide](Guide.md) · [Standalone skills](standalone/) · [Plugin README](linguistics-review/README.md) · [MIT license](LICENSE)
 
 You need the [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) with support for [local plugin marketplaces](https://learn.chatgpt.com/docs/developer-commands?surface=cli). If the plugin is already enabled, you can go straight to [your first review](#your-first-review).
 
